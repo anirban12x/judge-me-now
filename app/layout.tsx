@@ -10,7 +10,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "Judge Me ⚖️ – Let the Internet Decide",
   description: "Post your dilemma anonymously and let the internet judge you. A fun, anonymous opinion platform.",
-  generator: "v0.app",
+  generator: "pro.app",
   icons: {
     icon: [
       {
