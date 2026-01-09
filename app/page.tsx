@@ -4,6 +4,7 @@ import { useState, useEffect } from "react"
 import { getPosts, vote } from "@/lib/api"
 import HeroSection from "@/components/hero-section"
 import HowItWorks from "@/components/how-it-works"
+import RoastSection from "@/components/roast-section"
 import PostCard from "@/components/post-card"
 import LoadingSpinner from "@/components/loading-spinner"
 import EmptyState from "@/components/empty-state"
@@ -91,6 +92,7 @@ export default function Home() {
     <main className="min-h-screen">
       <HeroSection />
       <HowItWorks />
+      <RoastSection />
 
       {/* Posts Feed Section */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
