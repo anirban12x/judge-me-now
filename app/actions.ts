@@ -12,9 +12,9 @@ export async function generateRoast(situation: string) {
   // Using 1.5-flash as it has better availability on free tier
   const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
 
-  const prompt = `Give a light, playful, non-offensive roast of this situation. 
-  Keep it short (max 2 sentences). 
-  Avoid insults, hate speech, or anything genuinely hurtful. 
+  const prompt = `Give a light, playful, non-offensive roast of this situation. Do little insults and a brutal roast that makes people laugh and also give a suggestion to him. Add emojis in your reply to make it more fun. Use simple words.
+  Keep it short. 
+  Avoid hate speech, or anything genuinely hurtful. 
   Focus on the humor of the situation.
   
   Situation: ${situation}`;
